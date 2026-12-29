@@ -1,0 +1,6 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - label = ready
+    merge_conditions: []
+    merge_method: squash
